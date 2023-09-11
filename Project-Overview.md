@@ -1,11 +1,6 @@
 
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
+<h1>Brief Product Requirements Document</h1>
 
-</body>
-
-
-Brief Product Requirements Document
 
 Introduction
 
