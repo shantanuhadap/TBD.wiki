@@ -3,7 +3,7 @@
 
 ## Introduction
 
-Industry: The business operates in the online service marketplace industry, connecting customers with local contractors in interior remodeling such as flooring, painting, countertops, and more.
+> Industry: The business operates in the online service marketplace industry, connecting customers with local contractors in interior remodeling such as flooring, painting, countertops, and more.
 
 Idea Behind the Mobile App: The idea behind our mobile app stemmed from the growing need for a convenient and efficient platform that simplifies the process of finding and hiring local service providers. We observed that people often face challenges when trying to connect with professionals for various services, such as finding a good quality home improvements product and relible services. Traditional methods of searching through directories or asking for recommendations were time-consuming and lacks transparency.
 
