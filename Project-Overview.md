@@ -1,6 +1,6 @@
 Brief Product Requirements Document
 
-INTRODUCTION
+Introduction
 
 **Briefly outline what industry your business is in, the idea behind your mobile app (What made you think of building an app?), and how you expect the app will improve your business.**
 
