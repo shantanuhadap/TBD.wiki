@@ -27,8 +27,7 @@ Expected Business Improvement: We anticipate that our mobile app will significan
 6. Data-Driven Insights: By collecting data on user behavior and preferences, we can gain valuable insights into market trends, user needs, and areas for app improvement. This data-driven approach allows us to refine our services and adapt to changing customer demands.
 
 
-
-WHY
+<h1>WHY</h1>
 
 Creating a mobile app for our service marketplace platform was a strategic decision driven by several compelling reasons. Below, we outline the key motivations behind our choice to develop a mobile app:
 
