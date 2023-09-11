@@ -46,3 +46,6 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 7. User Engagement and Loyalty: Mobile apps have the potential to foster stronger user engagement and loyalty. They can send personalized recommendations, offer loyalty rewards, and create a sense of community among users. These strategies can lead to increased user retention and long-term customer relationships.
 
 8. Data Collection and Analysis: Mobile apps allow us to gather valuable data on user behavior, preferences, and trends. This data-driven approach empowers us to make informed decisions, refine our services, and continuously improve the user experience.
+
+![](https://github.com/shantanuhadap/TBD/assets/60413023/ddd82b47-2c9f-4dea-8ca4-bdaa7378acae)
+![Screenshot 2023-09-10 at 10 46 11 PM](https://github.com/shantanuhadap/TBD/assets/60413023/ddd82b47-2c9f-4dea-8ca4-bdaa7378acae)
