@@ -2,7 +2,7 @@
 <h1>Brief Product Requirements Document</h1>
 
 
-<h2>Introduction</h2>
+<h1>Introduction</h1>
 
 Industry: The business operates in the online service marketplace industry, connecting customers with local contractors in interior remodeling such as flooring, painting, countertops, and more.
 
