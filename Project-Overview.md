@@ -47,5 +47,4 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 
 8. Data Collection and Analysis: Mobile apps allow us to gather valuable data on user behavior, preferences, and trends. This data-driven approach empowers us to make informed decisions, refine our services, and continuously improve the user experience.
 
-![](https://github.com/shantanuhadap/TBD/assets/60413023/ddd82b47-2c9f-4dea-8ca4-bdaa7378acae)
-![Screenshot 2023-09-10 at 10 46 11 PM](https://github.com/shantanuhadap/TBD/assets/60413023/ddd82b47-2c9f-4dea-8ca4-bdaa7378acae)
+![](https://app.gemoo.com/share/image-annotation/559706926671740928?codeId=Pa6k1N13pkpbQ&origin=imageurlgenerator)
