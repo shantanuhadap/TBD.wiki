@@ -50,4 +50,4 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 ![Screenshot 2023-09-10 at 10 46 11 PM](https://github.com/shantanuhadap/TBD/assets/60413023/dddf106e-a9aa-4390-beb8-956692af6648.svg)
 
 
-> The focus is on enhancing the existing service marketplace app, either by making improvements to its functionality and user experience, redesigning it for better usability, or creating an entirely new version that incorporates updated features and technology to better serve customers and service providers.
+> The focus is on enhancing the existing service marketplace in an app, either by making improvements to its functionality and user experience, redesigning it for better usability, or creating an entirely new vision that incorporates updated features and technology to better serve local customers and service providers.
