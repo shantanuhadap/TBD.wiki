@@ -50,3 +50,5 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 
 
 > The focus is on enhancing the existing service marketplace in an app, either by making improvements to its functionality and user experience, redesigning it for better usability, or creating an entirely new vision that incorporates updated features and technology to better serve local customers and service providers.
+
+#What do you expect our app will do?
