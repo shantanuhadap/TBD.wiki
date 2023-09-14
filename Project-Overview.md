@@ -54,8 +54,11 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 # What do you expect our app will do?
 
 > Use Case Title: Requesting Home Flooring Services
-> Use Case ID: UC001
+
+> Use Case ID: CUC001
+
 > Primary Actor: Customer
+
 
 ## Preconditions:
 •	The customer is logged into the app.
@@ -93,8 +96,11 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 
 
 > Use Case Title: Responding to Customer Quote Request
-> Use Case ID: UC002
+
+> Use Case ID: PUC001
+
 > Primary Actor: Service Provider
+
 
 ## Preconditions:
 •	The service provider is registered and logged into the app.
