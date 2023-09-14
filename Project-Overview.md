@@ -53,9 +53,9 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 
 # What do you expect our app will do?
 
-Use Case Title: Requesting Home Flooring Services
-Use Case ID: UC001
-Primary Actor: Customer
+> Use Case Title: Requesting Home Flooring Services
+> Use Case ID: UC001
+> Primary Actor: Customer
 
 ## Preconditions:
 •	The customer is logged into the app.
@@ -90,16 +90,17 @@ Primary Actor: Customer
 
 ****************************************************************
 
-Use Case Title: Responding to Customer Quote Request
-Use Case ID: UC002
-Primary Actor: Service Provider
-Preconditions:
+> Use Case Title: Responding to Customer Quote Request
+> Use Case ID: UC002
+> Primary Actor: Service Provider
+
+## Preconditions:
 •	The service provider is registered and logged into the app.
 •	The service provider's availability, service offerings, and payment information are up-to-date in the app.
-Postconditions:
+## Postconditions:
 •	The service provider's quote is sent to the customer.
 •	The service provider is notified of the customer's decision to accept or decline their quote.
-Main Flow:
+## Main Flow:
 1.	The service provider opens the app and accesses the dashboard, which displays incoming customer quote requests, sorted by relevance.
 2.	The app presents a list of quote requests from customers, including details such as the type of service, the customer's location, and the customer's specific requirements.
 3.	The service provider selects a quote request to review in more detail. They can filter or sort requests based on their expertise and availability.
@@ -110,7 +111,7 @@ Main Flow:
 8.	After ensuring the quote is accurate, the service provider submits it to the customer for review.
 9.	The app confirms the submission of the quote and updates the request status to "Quote Submitted."
 10.	The customer receives a notification that a quote from the service provider is available for their review.
-Alternative Flows:
+## Alternative Flows:
 •	Service Provider Declines Request: If the service provider decides not to respond to a quote request, they can choose to decline it. The app updates the request status accordingly and removes it from the service provider's active requests.
 •	Customer Accepts Quote: If the customer accepts the service provider's quote, the app notifies the service provider of the acceptance and provides the customer's contact information.
 •	Customer Declines Quote: If the customer declines the service provider's quote or chooses another provider, the app notifies the service provider of the customer's decision.
