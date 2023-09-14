@@ -53,40 +53,35 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 
 # What do you expect our app will do?
 
-Use Case Title: Requesting Home Cleaning Services
-
+Use Case Title: Requesting Home Flooring Services
 Use Case ID: UC001
-
 Primary Actor: Customer
 
-Preconditions:
+## Preconditions:
+•	The customer is logged into the app.
+•	The customer's location is known to the app.
+•	The customer has specified their project requirements and preferences in the app.
+## Postconditions:
+•	The customer receives quotes from available service providers.
+•	Service providers are notified of the customer's project request.
+•	The customer can review and choose few service providers.
+## Main Flow:
+1.	The customer opens the app and navigates to the "Home Services" section.
+2.	The customer selects "Request Service."
+3.	The app prompts the customer to confirm their location and provides an option to update it if necessary.
+4.	The customer specifies additional details for the flooring service, such as the type of floors (e.g., LVP,  laminate), the number of rooms, preferred service date and time, and any special instructions.
+5.	The customer reviews the information provided and submits the estimate request.
+6.	The app's matching algorithm identifies available home service providers in the customer's area based on the request details.
+7.	The selected service providers receive a notification about the new cleaning request, including the customer's location and requirements.
+8.	Service providers interested in the job submit quotes, including their estimated price and availability.
+9.	The customer receives notifications as quotes from service providers come in.
+10.	The customer reviews the quotes, including service provider profiles, ratings, and reviews.
+11.	The customer selects a preferred service provider based on the received quotes and additional information.
+12.	The customer contacts the chosen service provider through the app's messaging feature to confirm the booking details and discuss any specifics.
+13.	The app sends a confirmation to the customer and service provider, including the agreed-upon date, time, and price for the home cleaning service.
+14.	The customer and service provider can communicate further to coordinate any necessary preparations or additional instructions before the scheduled cleaning.
+## Alternative Flows:
+•	No Available Service Providers: If there are no available service providers for the requested flooring service, the app notifies the customer and suggests alternative service times or asks the customer to consider similar service providers in nearby areas.
+•	Customer Cancels Request: If the customer decides to cancel the service request before selecting a service provider, the app updates the request status accordingly and allows the customer to submit a new request.
+•	Service Provider Declines Request: If a service provider declines the cleaning request, the app continues to search for alternative providers and notifies the customer of the declined offer.
 
-The customer is logged into the app.
-The customer's location is known to the app.
-The customer has specified their cleaning requirements and preferences in the app.
-Postconditions:
-
-The customer receives quotes from available home cleaning service providers.
-Service providers are notified of the customer's cleaning request.
-The customer can review and select a service provider.
-Main Flow:
-
-The customer opens the app and navigates to the "Home Services" section.
-The customer selects "Request Home Cleaning."
-The app prompts the customer to confirm their location and provides an option to update it if necessary.
-The customer specifies additional details for the cleaning service, such as the type of cleaning (e.g., deep cleaning, regular cleaning), the number of rooms, preferred cleaning date and time, and any special instructions.
-The customer reviews the information provided and submits the cleaning request.
-The app's matching algorithm identifies available home cleaning service providers in the customer's area based on the request details.
-The selected service providers receive a notification about the new cleaning request, including the customer's location and requirements.
-Service providers interested in the job submit quotes, including their estimated price and availability.
-The customer receives notifications as quotes from service providers come in.
-The customer reviews the quotes, including service provider profiles, ratings, and reviews.
-The customer selects a preferred service provider based on the received quotes and additional information.
-The customer contacts the chosen service provider through the app's messaging feature to confirm the booking details and discuss any specifics.
-The app sends a confirmation to the customer and service provider, including the agreed-upon date, time, and price for the home cleaning service.
-The customer and service provider can communicate further to coordinate any necessary preparations or additional instructions before the scheduled cleaning.
-Alternative Flows:
-
-No Available Service Providers: If there are no available service providers for the requested cleaning service, the app notifies the customer and suggests alternative service times or asks the customer to consider similar service providers in nearby areas.
-Customer Cancels Request: If the customer decides to cancel the cleaning request before selecting a service provider, the app updates the request status accordingly and allows the customer to submit a new request.
-Service Provider Declines Request: If a service provider declines the cleaning request, the app continues to search for alternative providers and notifies the customer of the declined offer.
