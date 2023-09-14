@@ -10,7 +10,7 @@
 * [Disliked Feature 1]: Limited search filters for customers to refine their service searches.
 * [Disliked Feature 2]: Slow response times from customer support.
 * [Disliked Feature 3]: Lack of a dedicated mobile app for service providers.
-
+************************************************************
 * [Competitor Name 2]:
 * Link: [Competitor 2 Website or App Link]
 * Features Liked:
@@ -21,7 +21,7 @@
 * [Disliked Feature 1]: Complex registration and onboarding process for service providers.
 * [Disliked Feature 2]: Limited availability in certain geographic areas.
 * [Disliked Feature 3]: Occasional delays in updating service provider profiles.
-
+************************************************************
 * [Competitor Name 3]:
 * Link: [Competitor 3 Website or App Link]
 * Features Liked:
@@ -33,13 +33,16 @@
 * [Disliked Feature 2]: Limited customization options for service requests.
 * [Disliked Feature 3]: Insufficient customer support responsiveness during peak times.
 
+************************************************************
+************************************************************
+
 # Indirect Competitors:
 
 * [Indirect Competitor Name 1]: (Explain why they are indirect competitors and mention their strengths and weaknesses.)
 * Link: [Indirect Competitor 1 Website or App Link]
 * Strengths: [Strength 1], [Strength 2]
 * Weaknesses: [Weakness 1], [Weakness 2]
-
+************************************************************
 * [Indirect Competitor Name 2]: (Explain why they are indirect competitors and mention their strengths and weaknesses.)
 * Link: [Indirect Competitor 2 Website or App Link]
 * Strengths: [Strength 1], [Strength 2]
