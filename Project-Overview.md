@@ -1,7 +1,4 @@
-
-# Brief Product Requirements Document
-
-## Introduction
+# Introduction
 
 > Industry: The business operates in the online service marketplace industry, connecting customers with local contractors in interior remodeling such as flooring, painting, countertops, and more.
 
@@ -26,7 +23,7 @@ Expected Business Improvement: We anticipate that our mobile app will significan
 6. Data-Driven Insights: By collecting data on user behavior and preferences, we can gain valuable insights into market trends, user needs, and areas for app improvement. This data-driven approach allows us to refine our services and adapt to changing customer demands.
 
 
-## WHY
+# Objective
 
 Creating a mobile app for our service marketplace platform was a strategic decision driven by several compelling reasons. Below, we outline the key motivations behind our choice to develop a mobile app:
 
@@ -51,7 +48,7 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 
 > The focus is on enhancing the existing service marketplace in an app, either by making improvements to its functionality and user experience, redesigning it for better usability, or creating an entirely new vision that incorporates updated features and technology to better serve local customers and service providers.
 
-# What do you expect our app will do?
+# What do you expect this app will do?
 
 > Use Case Title: Requesting Home Flooring Services
 
@@ -129,4 +126,26 @@ Creating a mobile app for our service marketplace platform was a strategic decis
 •	Quote Modification: If the customer requests changes or additional services after the initial quote submission, the service provider can modify the quote accordingly, with clear communication to the customer.
 This enhanced service provider's use case provides a more detailed overview of the actions and considerations involved when responding to customer quote requests within the app. It emphasizes the flexibility and adaptability of service providers in managing their responses and optimizing their engagement with potential customers.
 
+***************************
 
+# What is your product vision?
+
+## Product Vision:
+
+For homeowners and property owners who are seeking flooring services and high-quality surfaces products for their projects, "TBD" is a mobile app that will provide a revolutionary features. Unlike current business models or competitors like Thumbtack, Home Advisor, or Angi, our app will go beyond connecting customers with service providers and product suppliers. It will focus on building trust and enduring relationships between customers, remodeling service providers, and surfaces product suppliers, creating a unique ecosystem for home improvement.
+
+Key Features and Advantages:
+
+* Ecosystem: "TBD" will introduce the feature, where customers, remodeling service providers, and surfaces product suppliers can collaborate throughout the remodeling journey. Users will have a unified platform to discuss ideas, share inspiration, and track project progress.
+
+* Project Collaboration Hub: Our app will serve as a central hub where customers can post project details, share design preferences, and set project milestones. Service providers and product suppliers can engage in real-time discussions and offer insights, ensuring everyone is on the same page.
+
+* Personalized Recommendations: "TBD" will use AI and user data to provide personalized recommendations for service providers and surfaces product suppliers based on a customer's project requirements and budget. This tailored approach enhances the matchmaking process.
+
+* Reviews and Testimonials: In addition to traditional reviews, our app will feature collaborative testimonials where customers, service providers, and product suppliers can provide feedback and showcase their positive interactions. This builds trust and fosters strong relationships.
+
+* Resource Library: "TBD" will offer a comprehensive resource library with remodeling tips, product guides, and expert advice. Users can access valuable content to make informed decisions about their projects.
+
+* Community Engagement: To encourage strong relationships, we'll facilitate community engagement through discussion forums, Q&A sessions, and virtual project showcases. Users can connect with like-minded individuals and learn from each other's experiences.
+
+* Streamlined Transactions: While fostering relationships is a priority, we'll also offer a seamless transaction process for hiring service providers and purchasing surfaces products. Users can securely make payments, track orders, and manage project budgets within the app.
