@@ -82,6 +82,8 @@ Primary Actor: Customer
 14.	The customer and service provider can communicate further to coordinate any necessary preparations or additional instructions before the scheduled cleaning.
 ## Alternative Flows:
 •	No Available Service Providers: If there are no available service providers for the requested flooring service, the app notifies the customer and suggests alternative service times or asks the customer to consider similar service providers in nearby areas.
+
 •	Customer Cancels Request: If the customer decides to cancel the service request before selecting a service provider, the app updates the request status accordingly and allows the customer to submit a new request.
+
 •	Service Provider Declines Request: If a service provider declines the cleaning request, the app continues to search for alternative providers and notifies the customer of the declined offer.
 
