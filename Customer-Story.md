@@ -22,7 +22,7 @@
 4.	The customer specifies additional details for the flooring service, such as the type of floors (e.g., LVP,  laminate), the number of rooms, preferred service date and time, and any special instructions.
 5.	The customer reviews the information provided and submits the estimate request.
 6.	The app's matching algorithm identifies available home service providers in the customer's area based on the request details.
-7.	The selected service providers receive a notification about the new cleaning request, including the customer's location and requirements.
+7.	The selected service providers receive a notification about the new service request, including the customer's location and requirements.
 8.	Service providers interested in the job submit quotes, including their estimated price and availability.
 9.	The customer receives notifications as quotes from service providers come in.
 10.	The customer reviews the quotes, including service provider profiles, ratings, and reviews.
