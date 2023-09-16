@@ -62,26 +62,26 @@ Postconditions:
 •	The customer can review and choose a preferred service provider.
 
 Main Flow:
-1. The customer opens the app and navigates to the "Home Services" section.
-1. The customer selects "Request Service."
-1. The app prompts the customer to confirm their location and provides an option to update it if necessary.
-1. The customer specifies additional details for the flooring service, such as:
-1. Type of floors (e.g., LVP, laminate).
-1. Number of rooms.
-1. Preferred service date and time.
-1. Design preference (e.g., contemporary, rustic, modern, traditional).
-1. Special instructions.
-1. Browsing a gallery of past projects or popular designs, allowing the customer to create a 'Wishlist' of favored designs.
-1. The customer reviews the information provided and submits the estimate.
-1. The app's matching algorithm identifies available home service providers in the customer's area based on the provided details, ranking them from most to least relevant.
-1. The selected service providers receive a notification about the new service request, including the customer's location and requirements.
-1. Service providers can suggest relevant products from their partnered retailers, showing real-time availability and details.
-1. The customer receives notifications as quotes from service providers come in.
-1. The customer reviews the quotes and accompanying product suggestions, considering service provider profiles, ratings, and reviews.
-1. The customer selects a preferred service provider based on the received quotes and additional information.
-1. The customer contacts the chosen service provider through the app's messaging feature to confirm the booking details and discuss any specifics. If necessary, they schedule a visit to view the samples.
-1. The app sends a confirmation to the customer and service provider, including the agreed-upon date, time, and price for the home flooring service.
-1. The customer and service provider can communicate further to coordinate any necessary preparations or additional instructions before the scheduled flooring.
+The customer opens the app and navigates to the "Home Services" section.
+The customer selects "Request Service."
+The app prompts the customer to confirm their location and provides an option to update it if necessary.
+The customer specifies additional details for the flooring service, such as:
+Type of floors (e.g., LVP, laminate).
+Number of rooms.
+Preferred service date and time.
+Design preference (e.g., contemporary, rustic, modern, traditional).
+Special instructions.
+Browsing a gallery of past projects or popular designs, allowing the customer to create a 'Wishlist' of favored designs.
+The customer reviews the information provided and submits the estimate.
+The app's matching algorithm identifies available home service providers in the customer's area based on the provided details, ranking them from most to least relevant.
+The selected service providers receive a notification about the new service request, including the customer's location and requirements.
+Service providers can suggest relevant products from their partnered retailers, showing real-time availability and details.
+The customer receives notifications as quotes from service providers come in.
+The customer reviews the quotes and accompanying product suggestions, considering service provider profiles, ratings, and reviews.
+The customer selects a preferred service provider based on the received quotes and additional information.
+The customer contacts the chosen service provider through the app's messaging feature to confirm the booking details and discuss any specifics. If necessary, they schedule a visit to view the samples.
+The app sends a confirmation to the customer and service provider, including the agreed-upon date, time, and price for the home flooring service.
+The customer and service provider can communicate further to coordinate any necessary preparations or additional instructions before the scheduled flooring.
 
 Alternative Flows:
 •	No Available Service Providers: If there are no available service providers for the requested flooring service, the app notifies the customer and suggests alternative service times or asks the customer to consider similar service providers in nearby areas.
