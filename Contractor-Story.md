@@ -31,3 +31,48 @@
 •	Multiple Quote Requests: Service providers may receive multiple quote requests simultaneously. They can manage and respond to these requests independently, ensuring efficient allocation of their resources.
 •	Quote Modification: If the customer requests changes or additional services after the initial quote submission, the service provider can modify the quote accordingly, with clear communication to the customer.
 This enhanced service provider's use case provides a more detailed overview of the actions and considerations involved when responding to customer quote requests within the app. It emphasizes the flexibility and adaptability of service providers in managing their responses and optimizing their engagement with potential customers.
+
+***************
+******************
+
+Use Case Title: Responding to Customer Quote Request
+
+Use Case ID: PUC002
+
+Primary Actor: Service Provider
+
+Preconditions:
+
+* The service provider is registered and logged into the app.
+* The service provider's availability, service offerings, and payment information are up-to-date in the app.
+
+Postconditions:
+
+* The service provider's quote is sent to the customer.
+* The service provider is notified of the customer's decision to accept or decline their quote.
+
+Main Flow:
+
+1.	The service provider opens the app and accesses the dashboard, which displays incoming customer quote requests, sorted by relevance.
+2.	The app presents a list of quote requests, showing details such as service type, customer location, specific requirements, design preferences, and potential product names.
+3.	The service provider selects a quote request to review in detail, using filters or sorts based on their expertise and availability.
+4.	While evaluating the request, the service provider can instantly access partnered retailers' online platforms through the app to check real-time product pricing and availability tailored to the customer's requirements.
+5.	The service provider assesses their capacity, considering factors like availability, expertise, workload, and travel distance.
+6.	If interested, the service provider clicks "Respond to Request."
+7.	The app prompts the service provider to enter their quote, detailing the estimated service price, relevant service options (e.g., package choices), and any special notes or conditions. Here, they can also include product suggestions with real-time prices from their partnered retailers.
+8.	The service provider reviews the quote for accuracy, ensuring it matches the customer's needs.
+9.	After finalizing, the service provider submits the quote to the customer.
+10.	The app confirms the submission, updating the request status to "Quote Submitted" and provides analytics such as if quotes are signed, opened, or liked.
+11.	The customer is notified about the new quote for review.
+
+Alternative Flows:
+
+* Service Provider Declines Request: If the service provider decides against responding, they can decline the request. The app updates the status and removes it from their active list.
+* Customer Accepts Quote: Upon quote acceptance by the customer, the app informs the service provider and shares the customer's contact details.
+* Customer Declines Quote: If the customer declines or chooses another provider, the service provider is notified.
+* Direct Communication: Post quote acceptance, both parties can converse via the app's messaging system to finalize details and requirements.
+* Availability Update: Service providers can adjust their availability for a pending quote before customer review.
+* Handling Multiple Requests: Providers can manage and respond to numerous requests simultaneously, prioritizing based on their resources.
+* Quote Adjustment: If the customer suggests changes post the initial submission, providers can modify their quotes, ensuring transparent communication.
+
+
