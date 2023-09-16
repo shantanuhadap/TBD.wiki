@@ -38,8 +38,8 @@
 •	Service Provider Declines Request: If a service provider declines the cleaning request, the app continues to search for alternative providers and notifies the customer of the declined offer.
 
 
--------------------
--------------------
+******************************
+******************************
 
 Use Case Title: Requesting Home Flooring Services
 
