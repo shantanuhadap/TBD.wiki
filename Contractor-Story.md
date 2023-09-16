@@ -75,4 +75,5 @@ Alternative Flows:
 * Handling Multiple Requests: Providers can manage and respond to numerous requests simultaneously, prioritizing based on their resources.
 * Quote Adjustment: If the customer suggests changes post the initial submission, providers can modify their quotes, ensuring transparent communication.
 
-
+-------
+If a customer already has purchased products and contacts the service provider (contractor), the workflow would emphasize service provision rather than product sourcing. The retailer would be less involved in the initial quote but might still play a role if additional products are required or if the contractor needs to confirm details about the product for installation or compatibility purposes.
