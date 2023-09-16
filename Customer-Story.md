@@ -28,7 +28,7 @@
 10.	The customer reviews the quotes, including service provider profiles, ratings, and reviews.
 11.	The customer selects a preferred service provider based on the received quotes and additional information.
 12.	The customer contacts the chosen service provider through the app's messaging feature to confirm the booking details and discuss any specifics.
-13.	The app sends a confirmation to the customer and service provider, including the agreed-upon date, time, and price for the home cleaning service.
+13.	The app sends a confirmation to the customer and service provider, including the agreed-upon date, time, and price for the home flooring service.
 14.	The customer and service provider can communicate further to coordinate any necessary preparations or additional instructions before the scheduled cleaning.
 ## Alternative Flows:
 •	No Available Service Providers: If there are no available service providers for the requested flooring service, the app notifies the customer and suggests alternative service times or asks the customer to consider similar service providers in nearby areas.
