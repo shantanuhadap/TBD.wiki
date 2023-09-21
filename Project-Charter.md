@@ -1,4 +1,4 @@
-# Template - Project plan
+# Project plan
 
 Driver | @ mention the driver
 -- | --
