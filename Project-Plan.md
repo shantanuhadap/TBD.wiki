@@ -8,17 +8,30 @@ Due date | ??
 Key outcomes | fully functioning mobile app with all the below-defined objectives
 Status | in-progress
 
+## Goals
+
+## Success metrics
+
+## Stakeholders and roles
+
+## Scope
+
+
+Must have: | Add your project's core requirements
+-- | --
+Nice to have: | Add anything you want but don't strictly need
+Not in scope: | Add anything you don't want to include
+
+
+## Milestones and deliverables
+
+## Timeline and schedule
+
+## Communication plan
 
 
 
-Success metrics
 
-Stakeholders and roles
 
-Scope and budget
 
-Milestones and deliverables
 
-Timeline and schedule
-
-[Communication plan](https://asana.com/resources/communication-plan)
